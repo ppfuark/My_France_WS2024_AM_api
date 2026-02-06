@@ -1,0 +1,16 @@
+{
+  "blocks": [
+    {
+      "type": "text",
+      "content": "The Musée d’Orsay is a world-famous museum located in Paris, France. It is housed in a former railway station built in 1900."
+    },
+    {
+      "type": "image",
+      "content": "resources/Musee d Orsay/2.jpg"
+    },
+    {
+      "type": "text",
+      "content": "The museum holds an extensive collection of Impressionist and Post-Impressionist masterpieces from artists such as Monet, Van Gogh, and Degas."
+    }
+  ]
+}
